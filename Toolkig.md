@@ -1,0 +1,1 @@
+* [Generador de claves Bcrypt](https://www.browserling.com/tools/bcrypt)
