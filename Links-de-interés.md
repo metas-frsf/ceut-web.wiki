@@ -5,6 +5,7 @@
 * [Documentación de Bootstrap 4.x](https://getbootstrap.com/docs/4.4/getting-started/introduction/)
 * [Curso introductorio gratuito de Angular - En español](https://cursos.arquitecturajava.com/p/introduccion-a-angular?affcode=135997_o3afzmfw&gclid=Cj0KCQjw6_vzBRCIARIsAOs54z5GchVkgFgiRvlGwP08DGwnvZAp4EaKyQE98JaLJ1duIdQBOajU344aApCMEALw_wcB)
 * [Web Development Full Course - 10 Hours](https://www.youtube.com/watch?v=Q33KBiDriJY)
+* [Using Angular CLI to serve over https locally](https://medium.com/@richardr39/using-angular-cli-to-serve-over-https-locally-70dab07417c8)
 
 # Herramientas IT:
 * [Generación de passwords con Bcrypt](https://www.browserling.com/tools/bcrypt)
