@@ -1,7 +1,7 @@
  Para poder vincular la API del servidor de manera insegura, usando HTTP en vez de HTTPS, debe de comentarse la primer línea que se muestra debajo en el archivo environment.ts y proceder a comentar la segunda. El puerto 4000 es el que NodeJS utiliza para correr bajo HTTP y el 443 es el que utiliza para correr bajo HTTPS.
 
-`  // apiUrl: 'http://localhost:4000',`
-  `apiUrl: 'https://localhost:443'
+`  // apiUrl: 'http://localhost:4000',
+  apiUrl: 'https://localhost:443'
 `
 
 Existen dos pares de certificados para correr el servidor y el cliente localmente. El del servidor se encuentra en el directorio server/_certificates, mientras que el del cliente se encuentra en la carpeta src/assets/certificates
